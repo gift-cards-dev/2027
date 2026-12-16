@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 معاكِ أحلى ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- خلفية قلوب ونجوم ناعمة -->
+  <div class="floating-bg" id="floatingBg" aria-hidden="true"></div>
+
+  <!-- شاشة اللودنج 0 -> 10 -> 0 -->
+  <div class="preloader" id="preloader">
+    <div class="loader-card">
+      <div class="loader-heart">♥</div>
+      <p class="loader-subtitle" id="loaderStatus">بنجهّز بداية 2027...</p>
+      <div class="loader-number" id="loaderNumber">0</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <span class="loader-hint">كل ثانية معاكِ ليها معنى تاني</span>
+    </div>
+  </div>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="main-wrapper hidden" id="mainContent">
+    <!-- الهيرو -->
+    <header class="hero section">
+      <span class="badge">إهداء خاص لبداية سنة جديدة ✨</span>
+      <h1>أحلى حاجة في <span class="highlight">2027</span><br />إنها بتبتدي وتكمل بيكي</h1>
+      <p class="hero-desc">
+        السنة الجديدة مش مجرد رقم بيتغير في النتيجة.. السنة الجديدة هي إن وجودك لسه مطمّن قلبي،
+        وإن كل يوم جاي لسه فيه ضحكتك، كلامك، ووجودك اللي بيهوّن أي تعب.
+      </p>
+      <div class="hero-actions">
+        <a href="#reasons" class="btn-primary">اكتشفي رسايل 2027 ↓</a>
+        <button class="btn-outline" id="loveRainBtn">ابعتي دفعة حب ♥</button>
+      </div>
+    </header>
+
+    <!-- فكرة 1: كروت بتتقلب (3D Flip Cards) -->
+    <section class="section" id="reasons">
+      <div class="section-head">
+        <span class="section-tag">اضغطي على كل كارت عشان يتقلب</span>
+        <h2>ليه 2027 أحلى بيكي؟</h2>
+      </div>
+
+      <div class="flip-grid">
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="card-num">01</span>
+              <h3>أول أمنية في السنة</h3>
+              <p>المسي الكارت عشان تشوفي الرسالة ✨</p>
+            </div>
+            <div class="flip-back">
+              <h3>أول أمنية في 2027</h3>
+              <p>
+                أول حاجة اتمنيتها وأنا بستقبل 2027 إن ربنا يديم وجودك في حياتي،
+                لإن وجودك لوحده كفيل يخلي أي سنة مهما كانت صعبة تبقى خفيفة ومليانة أمان.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="card-num">02</span>
+              <h3>تفاصيلك الصغيرة</h3>
+              <p>المسي الكارت عشان تشوفي الرسالة ✨</p>
+            </div>
+            <div class="flip-back">
+              <h3>تفاصيلك الصغيرة</h3>
+              <p>
+                أكتر حاجة بحبها فيكي إن أبسط كلامك بيغيّر مودي في ثانية،
+                وإن وجودك بيخليني أحس إن الدنيا لسه فيها حاجة حلوة تستاهل تتعاش بجد.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <span class="card-num">03</span>
+              <h3>وعد السنة الجديدة</h3>
+              <p>المسي الكارت عشان تشوفي الرسالة ✨</p>
+            </div>
+            <div class="flip-back">
+              <h3>وعد 2027</h3>
+              <p>
+                اوعدك إن في 2027 هفضل دايمًا في ضهرك، أشاركك فرحتك قبل تعبك،
+                وأفكرك دايمًا إنك أغلى وأجمل حد دخل حياتي.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- فكرة 2: أظرف جوابات بختم شمعي بدل البوكسات -->
+    <section class="section" id="letters">
+      <div class="section-head">
+        <span class="section-tag">بدل الهدايا التقليدية.. جوابات مكتوبة ليكي</span>
+        <h2>افتحي الجواب اللي ينادي عليكي</h2>
+      </div>
+
+      <div class="envelopes-grid">
+        <button class="envelope-item" data-letter="0">
+          <div class="wax-seal">♥</div>
+          <h3>جواب لما تحسي إن اليوم طويل</h3>
+          <span>اضغطي لفك الختم وقراءة الجواب</span>
+        </button>
+
+        <button class="envelope-item" data-letter="1">
+          <div class="wax-seal">★</div>
+          <h3>جواب عن مكانك في قلبي</h3>
+          <span>اضغطي لفك الختم وقراءة الجواب</span>
+        </button>
+
+        <button class="envelope-item" data-letter="2">
+          <div class="wax-seal">27</div>
+          <h3>جواب لأحلامنا في 2027</h3>
+          <span>اضغطي لفك الختم وقراءة الجواب</span>
+        </button>
+
+        <button class="envelope-item" data-letter="3">
+          <div class="wax-seal">∞</div>
+          <h3>جواب سرّي من القلب</h3>
+          <span>اضغطي لفك الختم وقراءة الجواب</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- فكرة 3: كبسولة اختيارات 2027 التفاعلية -->
+    <section class="section" id="capsule">
+      <div class="capsule-box">
+        <span class="section-tag">كبسولة 2027 التفاعلية</span>
+        <h2>اختاري أول حاجة نعملها سوا في 2027</h2>
+        <p class="capsule-sub">اختاري اختيار واحد وهتطلع لكِ رسالة مخصصة ليه:</p>
+
+        <div class="choices-row" id="choicesRow">
+          <button class="choice-btn" data-choice="coffee">☕ خروجة قهوة وكلام طويل</button>
+          <button class="choice-btn" data-choice="laugh">😂 يوم كله ضحك وفصلان</button>
+          <button class="choice-btn" data-choice="dream">🌟 نحقق هدف كبير سوا</button>
+          <button class="choice-btn" data-choice="surprise">🎁 مفاجأة من غير مناسبة</button>
+        </div>
+
+        <div class="choice-result" id="choiceResult">
+          اختاري أي اختيار فوق عشان تشوفي رسالته ليكي 💌
+        </div>
+      </div>
+    </section>
+
+    <!-- الختام -->
+    <footer class="footer section">
+      <div class="final-note">
+        <h2>كل سنة وإنتِ أجمل بداية ونهاية</h2>
+        <p>
+          2026 خلصت بكل اللي فيها، وأحلى مكسب طلعت بيه منها هو إنك مكملة معايا في 2027.
+          ربنا يخليكي ليا ويديمك نعمة في حياتي دايمًا.
+        </p>
+        <button class="btn-primary" id="celebrateBtn">احتفلي ببداية 2027 ✨</button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- نافذة قراءة الجواب (Modal) -->
+  <div class="letter-modal" id="letterModal" aria-hidden="true">
+    <div class="letter-paper">
+      <button class="close-modal" id="closeModal" aria-label="إغلاق">✕</button>
+      <span class="letter-date" id="modalTag">رسالة خاصة • 2027</span>
+      <h3 id="modalTitle">عنوان الجواب</h3>
+      <div class="letter-body" id="modalBody"></div>
+      <div class="letter-sign">— دايمًا جنبك ♥</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
